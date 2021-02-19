@@ -1,4 +1,3 @@
-# Error Code Information
 There are some error code information contained in the TOKE system, below is an explanation regarding the code.
 
 ### 2307-1
